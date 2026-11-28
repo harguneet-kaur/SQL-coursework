@@ -1,11 +1,13 @@
-Saras Data Pipelines with Databricks and Airflow: SQL submissions
-Files
+**Saras Data Pipelines with Databricks and Airflow: SQL submissions
+**Files
 
-select_exercise.sql - 2.5 Graded Programming Assignment SQL, Exercise 1: Mastering the SQL SELECT Statement. Selects id, name and department from employees, limited to 10 records.
-joins_aggregations.sql - 2.5 Graded Programming Assignment Advanced SQL, Exercise 2: SQL Joins & Aggregations. Contains all seven exercises, each identified by a comment: employees and department budgets; employees and their managers (self-join); employee count by department; average salary by department; salary summary by department; departments with more than two employees; and department budget and salary comparison.
+**select_exercise.sql **- 2.5 Graded Programming Assignment SQL, Exercise 1: Mastering the SQL SELECT Statement. Selects id, name and department from employees, limited to 10 records.
+
+
+**joins_aggregations.sql** - 2.5 Graded Programming Assignment Advanced SQL, Exercise 2: SQL Joins & Aggregations. Contains all seven exercises, each identified by a comment: employees and department budgets; employees and their managers (self-join); employee count by department; average salary by department; salary summary by department; departments with more than two employees; and department budget and salary comparison.
 All queries were verified in the UtilityBase SQL Playground against its sample SQLite employees and departments tables.
 
-Retail Data ELT Lab
+**Retail Data ELT Lab**
 
 The executed Retail Data ELT Lab notebook (Python and SQLite in Google Colab, shared as Anyone with the link can view) is here:
 
